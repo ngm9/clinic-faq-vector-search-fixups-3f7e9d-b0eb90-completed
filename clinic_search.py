@@ -175,6 +175,13 @@ def index_documents(store: VectorStore, documents: List[Dict]) -> int:
     Called again whenever a new edition of the handbook is published.
     Returns the number of passages written.
     """
+    store.client.delete_collection(COLLECTION)
+    store.client.create_collection(
+        collection_name=COLLECTION,
+        vectors_config=models.VectorParams(
+            size=DIM, distance=models.Distance.DOT
+        )
+    )
     chunks = chunk_documents(documents)
     for chunk in chunks:
         store.add(chunk, embed(chunk["text"]))
@@ -195,8 +202,16 @@ def search(store: VectorStore, query: str, top_k: int = 3,
     if top_k <= 0 or not query_vec.any():
         return []
     flt = models.Filter(
-        must_not=[models.FieldCondition(key="superseded", match=models.MatchValue(value=True))],
+        must_not=[models.FieldCondition(
+            key="superseded",
+            match=models.MatchValue(value=True))],
     )
+
+    if department is not None:
+        flt.must = [models.FieldCondition(
+            key="department",
+            match=models.MatchValue(value=department)
+        )]
     hits = store.client.query_points(
         collection_name=COLLECTION,
         query=query_vec.tolist(),
