@@ -1,0 +1,133 @@
+{
+  "edition": "2026-10",
+  "documents": [
+    {
+      "doc_id": "billing-01",
+      "section": "copays",
+      "department": "billing",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Patients must pay any required copay at the time of their appointment. The copay amount depends on the insurance plan on file. If the copay is not collected during check in, the billing team will mail an invoice within five business days. Unpaid copay balances older than thirty days may be referred to the billing supervisor for follow up."
+    },
+    {
+      "doc_id": "billing-02",
+      "section": "refunds",
+      "department": "billing",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Refunds for overpayment are issued to the original payment method whenever possible. A refund request is reviewed by the billing team and processed within ten business days. Patients who paid by cash receive a mailed check. Refund questions should be directed to the billing desk during normal clinic hours."
+    },
+    {
+      "doc_id": "billing-03",
+      "section": "payment-plans",
+      "department": "billing",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Patients with a balance above two hundred dollars can ask for a monthly payment plan. Plans run for up to twelve months and carry no interest. A missed instalment pauses the plan until the patient contacts the billing desk. Payment plans are set up in person or over the phone with a billing coordinator."
+    },
+    {
+      "doc_id": "billing-04",
+      "section": "insurance-claims",
+      "department": "billing",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "The clinic submits insurance claims on the patient's behalf after every visit. When an insurer denies a claim, the billing team checks the coding and resubmits it once. If the claim is denied a second time, the patient receives a statement explaining the balance they owe. Patients should bring their current insurance card to every visit so claims go to the right plan."
+    },
+    {
+      "doc_id": "scheduling-01",
+      "section": "appointments",
+      "department": "scheduling",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "New appointments can be booked by phone or through the patient portal. A confirmation message is sent the day before each appointment. Same day appointments are offered based on provider availability. Patients who arrive more than fifteen minutes late may be asked to rebook."
+    },
+    {
+      "doc_id": "scheduling-02",
+      "section": "cancellations",
+      "department": "scheduling",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "A cancellation made with less than twenty four hours notice is recorded as a late cancellation. Three late cancellations in a single year may require a short conversation with the scheduling coordinator. Emergencies are always reviewed with understanding and do not count against the patient. Patients can cancel by phone, by replying to the reminder text, or in the patient portal."
+    },
+    {
+      "doc_id": "scheduling-03",
+      "section": "saturday-clinic",
+      "department": "scheduling",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "The clinic runs a walk-in session every Saturday morning from nine until noon. Walk-in patients are seen in order of arrival, with urgent symptoms triaged first. No booking is needed for the Saturday session, but patients should bring photo identification."
+    },
+    {
+      "doc_id": "scheduling-04",
+      "section": "telehealth",
+      "department": "scheduling",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Video visits are available for follow up care, medication reviews and test result discussions. Patients receive a secure video link by text message thirty minutes before the visit starts. A video visit that drops can be resumed from the same link within ten minutes. Physical examinations, vaccinations and injections always require an in person visit."
+    },
+    {
+      "doc_id": "records-01",
+      "section": "access",
+      "department": "records",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Patients may request a copy of their medical records by submitting a signed release form to the records office. Standard requests are fulfilled within fifteen business days. Records can be delivered by secure portal download or by mail. Requests may also be sent by fax to the records office on the second floor. Urgent requests from another treating provider are completed within two business days. There is no fee for the first copy requested in a calendar year."
+    },
+    {
+      "doc_id": "records-02",
+      "section": "privacy",
+      "department": "records",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Medical records are protected and only shared with people the patient has authorized. Staff must verify identity before releasing any record. Any suspected privacy concern should be reported to the records office so it can be reviewed promptly. Every concern is documented in the clinic privacy log."
+    },
+    {
+      "doc_id": "records-03",
+      "section": "corrections",
+      "department": "Records",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Patients who find a mistake in their chart can ask for a correction in writing. The records office forwards the request to the treating provider, who decides within thirty days. If the provider declines the change, the patient may add a written statement of disagreement to the chart. Corrections never delete the original entry, which stays visible in the history."
+    },
+    {
+      "doc_id": "records-04",
+      "section": "transfers",
+      "department": "Records",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "When a patient moves to a new doctor, the clinic sends the full chart directly to the new practice. Transfers need a signed authorization naming the receiving practice. Charts are sent through the secure provider exchange and arrive within seven business days. The clinic keeps its own copy of the chart for ten years after the last visit."
+    },
+    {
+      "doc_id": "nursing-01",
+      "section": "refills",
+      "department": "nursing",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Prescription refill requests are handled by the nursing team within two business days. Patients should ask their pharmacy to send the refill request, or use the patient portal. Controlled medications cannot be refilled without a visit with the prescribing provider. Running out of an essential medication over a weekend should be reported to the on-call nurse line."
+    },
+    {
+      "doc_id": "nursing-02",
+      "section": "lab-results",
+      "department": "nursing",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Lab results are released to the patient portal as soon as the provider has reviewed them. A nurse calls the patient within three business days if any result needs action. Normal results are not followed by a phone call. Patients who have not seen a result after ten days should message the nursing team."
+    },
+    {
+      "doc_id": "nursing-03",
+      "section": "vaccinations",
+      "department": "nursing",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Seasonal flu shots are offered at every visit from September through March. Childhood vaccines follow the national schedule and are recorded in the state registry. Travel vaccines need an appointment at least six weeks before departure. Patients should wait in the clinic for fifteen minutes after any injection."
+    },
+    {
+      "doc_id": "nursing-04",
+      "section": "wound-care",
+      "department": "nursing",
+      "effective_from": "2026-01-01",
+      "superseded_by": null,
+      "text": "Dressings on minor wounds should be changed every day and kept dry. Patients are asked to call the nursing line if a wound becomes red, swollen or warm. Stitches are usually removed by a nurse after seven to ten days."
+    }
+  ]
+}

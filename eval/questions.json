@@ -1,0 +1,162 @@
+{
+  "questions": [
+    {
+      "question": "When does a patient have to pay their copay?",
+      "expected": [
+        "billing-01"
+      ]
+    },
+    {
+      "question": "How many days until an overpayment refund reaches the patient?",
+      "expected": [
+        "billing-05"
+      ]
+    },
+    {
+      "question": "Can a patient pay a large balance in monthly instalments?",
+      "expected": [
+        "billing-03"
+      ]
+    },
+    {
+      "question": "What happens after the insurer denies a claim?",
+      "expected": [
+        "billing-04"
+      ]
+    },
+    {
+      "question": "How can a patient book a new appointment?",
+      "expected": [
+        "scheduling-01"
+      ]
+    },
+    {
+      "question": "What counts as a late cancellation?",
+      "expected": [
+        "scheduling-02"
+      ]
+    },
+    {
+      "question": "Which appointments can be done as a video visit?",
+      "expected": [
+        "scheduling-04"
+      ]
+    },
+    {
+      "question": "How does a patient get a copy of their medical records?",
+      "expected": [
+        "records-01"
+      ]
+    },
+    {
+      "question": "Who is allowed to see a patient's medical records?",
+      "expected": [
+        "records-02"
+      ]
+    },
+    {
+      "question": "A patient found a mistake in their chart, what can they do?",
+      "expected": [
+        "records-03"
+      ]
+    },
+    {
+      "question": "How is a chart sent to a new doctor?",
+      "expected": [
+        "records-04"
+      ]
+    },
+    {
+      "question": "How long does a prescription refill take?",
+      "expected": [
+        "nursing-01"
+      ]
+    },
+    {
+      "question": "Will a nurse call about lab results?",
+      "expected": [
+        "nursing-02"
+      ]
+    },
+    {
+      "question": "When does the clinic offer flu shots?",
+      "expected": [
+        "nursing-03"
+      ]
+    },
+    {
+      "question": "When are stitches removed?",
+      "expected": [
+        "nursing-05"
+      ]
+    },
+    {
+      "question": "Is there a charge for a copy of my records?",
+      "expected": [
+        "records-01"
+      ]
+    },
+    {
+      "question": "What should patients bring so the claim goes to the right insurance plan?",
+      "expected": [
+        "billing-04"
+      ]
+    },
+    {
+      "question": "What if the video call drops during a visit?",
+      "expected": [
+        "scheduling-04"
+      ]
+    },
+    {
+      "question": "Who handles refills for controlled medications?",
+      "expected": [
+        "nursing-01"
+      ]
+    },
+    {
+      "question": "How quickly does the provider decide on a chart correction?",
+      "expected": [
+        "records-03"
+      ]
+    },
+    {
+      "question": "Copay due when?",
+      "expected": [
+        "billing-01"
+      ]
+    },
+    {
+      "question": "Refund timing?",
+      "expected": [
+        "billing-05"
+      ]
+    },
+    {
+      "question": "flu shots?",
+      "expected": [
+        "nursing-03"
+      ]
+    },
+    {
+      "question": "What is the parking fee?",
+      "expected": []
+    },
+    {
+      "question": "What time does the cafeteria on the ground floor open?",
+      "expected": []
+    },
+    {
+      "question": "Which floor has the staff kitchen and the microwave?",
+      "expected": []
+    },
+    {
+      "question": "What is the guest wifi network name and password?",
+      "expected": []
+    },
+    {
+      "question": "Which printer on the second floor prints in colour?",
+      "expected": []
+    }
+  ]
+}
